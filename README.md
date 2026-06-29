@@ -1,0 +1,1 @@
+This a wavefom data extractor used to extract meaningful data from vibrational analysis of a bearing to detect a fault in them.
